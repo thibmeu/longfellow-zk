@@ -28,6 +28,15 @@ add_library(mdoc_static STATIC
 proofs_add_test(mdoc_signature_test)
 target_link_libraries(mdoc_signature_test mdoc)
 
+proofs_add_test(issuer_set_poc_test)
+target_link_libraries(issuer_set_poc_test mdoc)
+
+proofs_add_test(merged_credential_test)
+target_link_libraries(merged_credential_test mdoc)
+
+proofs_add_test(issuer_hiding_eval_test)
+target_link_libraries(issuer_hiding_eval_test mdoc)
+
 #proofs_add_test(zk_spec_test)
 #target_link_libraries(zk_spec_test mdoc)
 
